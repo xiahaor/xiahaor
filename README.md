@@ -67,7 +67,7 @@ Always believe that something wonderful is about to happen.
 ---
 
 <details open>
-<summary><code>$ cat ~/hardware.yaml</code>（默认展开，可收起）</summary>
+<summary><code>$ cat ~/hardware.yaml</code></summary>
 
 ```yaml
 desktop:   i5-12600KF / Intel Arc B580 12G / 32G RAM / 2K 200Hz + 1080P 180Hz (白色海景房)
